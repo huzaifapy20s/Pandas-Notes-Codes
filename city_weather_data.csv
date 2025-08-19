@@ -1,0 +1,31 @@
+City,Temperature (°C),Feels Like (°C),Humidity (%),Pressure (hPa),Weather,Wind Speed (m/s)
+New York,23.35,23.54,69,1002,Few clouds,7.2
+San Francisco,23.3,23.3,62,1015,Few clouds,3.6
+London,21.78,21.76,67,1018,Broken clouds,4.12
+Tokyo,15.9,15.5,75,1005,Heavy intensity rain,9.77
+Delhi,30.05,31.28,51,996,Haze,1.03
+Cairo,26.42,26.42,50,1009,Clear sky,5.66
+Sao Paulo,17.63,17.35,73,1021,Few clouds,5.14
+Sydney,12.98,12.53,84,1027,Overcast clouds,3.6
+Toronto,24.59,24.31,46,1000,Overcast clouds,1.79
+Paris,28.03,28.22,47,1018,Clear sky,3.09
+Paris,23.35,23.54,69,1002,Few clouds,7.2
+Toronto,23.3,23.3,62,1015,Few clouds,3.6
+Sydney,21.78,21.76,67,1018,Broken clouds,4.12
+Sao Paulo,15.9,15.5,75,1005,Heavy intensity rain,9.77
+Cairo,30.05,31.28,51,996,Haze,1.03
+Delhi,26.42,26.42,50,1009,Clear sky,5.66
+Tokyo,17.63,17.35,73,1021,Few clouds,5.14
+London,12.98,12.53,84,1027,Overcast clouds,3.6
+San Francisco,24.59,24.31,46,1000,Overcast clouds,1.79
+New York,28.03,28.22,47,1018,Clear sky,3.09
+Toronto,23.35,23.54,69,1002,Few clouds,7.2
+Paris,23.3,23.3,62,1015,Few clouds,3.6
+Sao Paulo,21.78,21.76,67,1018,Broken clouds,4.12
+Sydney,15.9,15.5,75,1005,Heavy intensity rain,9.77
+Delhi,30.05,31.28,51,996,Haze,1.03
+Cairo,26.42,26.42,50,1009,Clear sky,5.66
+London,17.63,17.35,73,1021,Few clouds,5.14
+Tokyo,12.98,12.53,84,1027,Overcast clouds,3.6
+New York,24.59,24.31,46,1000,Overcast clouds,1.79
+San Francisco,28.03,28.22,47,1018,Clear sky,3.09
